@@ -18,9 +18,8 @@
 3. Open curly braces always go on the same line as whatever necessitates them.
 4. `else` goes on the same line as the closing curly brace.
 5. Use two (2) spaces for indentation.
-6. The `export` keyword should be on its own line.
-7. Function and class signatures may exceed 80 chars; use a maximum of 80 chars for all other lines.
-8. Strings should always use single quotes if they do not contain interpolated values:
+6. Function and class signatures may exceed 80 chars; use a maximum of 80 chars for all other lines.
+7. Strings should always use single quotes if they do not contain interpolated values:
 ```typescript
   let foo = 'bar';       // static string
   let baz = `${5 * 5}`;  // interpolated string
@@ -49,8 +48,7 @@
 /**
  * The base message object which can be sent to a message handler.
  */
-export
-interface IMessage {
+export interface IMessage {
   /**
    * The type of the message.
    */
@@ -68,12 +66,10 @@ if (parent) {
 }
 ```
 
-
 - Bit flags:
 
 ```typescript
-export
-enum WidgetFlag {
+export enum WidgetFlag {
   /**
    * The widget is attached to the DOM.
    */
@@ -82,8 +78,7 @@ enum WidgetFlag {
 ```
 
 ```typescript
-export
-class Widget {
+export class Widget {
   /**
    * Test whether the given widget flag is set.
    */
